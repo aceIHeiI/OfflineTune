@@ -10,6 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="Android 8.0+">
+  <img src="https://img.shields.io/github/downloads/aceIHeiI/OfflineTune/total?label=descargas" alt="Descargas">
 </p>
 
 # 🪶 Pesa muy poco: unos 4.7 MB
