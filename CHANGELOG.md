@@ -2,6 +2,25 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [2.4.9] - 2026-11-28
+
+### Añadido
+- **En Video, los mismos controles que en Canción:** velocidad, temporizador, repetir A-B, tono, ecualizador, bajos, virtualizador y reverberación. **Omitir silencios** tiene en Video su propio botón, apagado de fábrica.
+- **Manual en español e inglés** dentro de la app: cambia con el idioma que elijas.
+- **Portadas privadas:** las nuevas se guardan en la carpeta privada de la app. Si le das acceso a tus archivos, deja además una copia en Música para recuperarlas al reinstalar.
+- **Actualizador con verificación:** antes de instalar comprueba que la descarga venga por HTTPS desde GitHub, que su tamaño y su huella SHA-256 coincidan, y que sea la misma app, con la misma firma y una versión más nueva.
+- **Artista y título:** si un archivo no trae etiquetas, la app los separa del nombre (`Artista - Título`).
+- **OfflineTune Car, aviso de la red automática:** la red la crea el teléfono, así que con ella no funciona Android Auto inalámbrico; su nombre y contraseña cambian cada vez y el teléfono puede salir de su WiFi.
+
+### Corregido
+- **El ecualizador guardado se aplica al arrancar**, desde la primera canción.
+- **Cambiar de carpeta ya no deja la música dentro de la app:** al mover, las canciones quedan en la carpeta que elegiste, sin sobrescribir ninguna, y siguen ahí aunque desinstales la app.
+- **Pantallas chicas y letra grande:** los botones ya no se aplastan ni parten las palabras, y en la barra de abajo «Biblioteca» se ve completa.
+- **OfflineTune Car:** la conexión con el coche se apaga sola si en 5 minutos no se conecta ningún coche, y la red automática se apaga con ella.
+- **OfflineTune Car:** el aviso dice «activa» solo con un coche conectado; si no, «Esperando al coche».
+- **Seguir sonando al encender** reanuda solo con el coche: encender el teléfono no hace sonar nada y los audífonos no cuentan.
+- **OfflineTune Car:** la música se pausa sola al desconectarte del coche, cuando el enlace se cae y no vuelve o cuando se desconecta el Bluetooth del coche.
+
 ## [2.4.8] - 2026-11-20
 
 ### Corregido
