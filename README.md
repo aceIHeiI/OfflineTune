@@ -42,9 +42,11 @@ Descarga **`OfflineTune-v2.4.10.apk`** en **[Releases](https://github.com/aceIHe
   <img src="assets/v244-mini-estilos.jpg" width="100%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
 
-## 🆕 Nuevo en la 2.4.9
+## 🆕 Nuevo en la 2.4.10
 
 Nuevo en la 2.4.10: el título del video y los títulos de los relacionados ya se leen bien en la pantalla de Video.
+
+actualización:2.4.9
 
 - 🎬 **En Video, los mismos controles que en Canción:** velocidad, temporizador, repetir A-B, tono, ecualizador, bajos, virtualizador y reverberación. **Omitir silencios** tiene en Video su propio botón, apagado de fábrica.
 - 🎛️ **Tu ecualizador, desde la primera canción:** lo que dejaste guardado se aplica solo al abrir la app.
