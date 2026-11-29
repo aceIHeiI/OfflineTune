@@ -21,7 +21,7 @@
 
 ## ⬇️ Descargar
 
-Descarga **`OfflineTune-v2.4.9.apk`** en **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)**. No necesitas nada más.
+Descarga **`OfflineTune-v2.4.10.apk`** en **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)**. No necesitas nada más.
 
 ## 📱 Capturas
 
@@ -43,6 +43,8 @@ Descarga **`OfflineTune-v2.4.9.apk`** en **[Releases](https://github.com/aceIHei
 </p>
 
 ## 🆕 Nuevo en la 2.4.9
+
+Nuevo en la 2.4.10: el título del video y los títulos de los relacionados ya se leen bien en la pantalla de Video.
 
 - 🎬 **En Video, los mismos controles que en Canción:** velocidad, temporizador, repetir A-B, tono, ecualizador, bajos, virtualizador y reverberación. **Omitir silencios** tiene en Video su propio botón, apagado de fábrica.
 - 🎛️ **Tu ecualizador, desde la primera canción:** lo que dejaste guardado se aplica solo al abrir la app.
@@ -88,7 +90,7 @@ Descarga **`OfflineTune-v2.4.9.apk`** en **[Releases](https://github.com/aceIHei
 
 ## 📲 Instalación
 
-1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v2.4.9.apk`.
+1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v2.4.10.apk`.
 2. Ábrelo en tu teléfono y permite instalar apps de fuentes desconocidas si te lo pide.
 3. Para actualizar, instala la versión nueva encima: **no pierdes tus canciones**.
 

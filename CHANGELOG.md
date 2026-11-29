@@ -2,6 +2,11 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [2.4.10] - 2026-11-28
+
+### Corregido
+- **Pantalla de Video:** el título del video, los títulos de los relacionados, «A continuación», «Videos relacionados» y los botones de agregar a la cola, subir, bajar y quitar ya se leen bien. Antes salían oscuros sobre el fondo negro.
+
 ## [2.4.9] - 2026-11-28
 
 ### Añadido
