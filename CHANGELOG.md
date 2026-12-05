@@ -2,6 +2,35 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.0] - 2026-12-05
+
+Reúne todo lo probado desde la 2.4.10 hasta esta versión, en **OfflineTune** y en **OfflineTune Car**. Velora Drive no cambia (sigue en la 1.0.3).
+
+### Añadido
+- **Español e inglés en toda la app:** sigue el idioma del teléfono o el que elijas en Ajustes › Apariencia › Idioma, sin textos mezclados (pantallas, avisos, notificaciones, errores y manual).
+- **Manual de usuario completo** en español e inglés, con botón de librito en Inicio, junto a Ko-fi y Ajustes. Empieza por cómo importar listas de Spotify y Deezer y explica los formatos: se importan **FLAC, WAV y ALAC (.m4a)**, además de MP3, M4A AAC, OPUS, OGG, AAC y WEBM; **DSD, APE y WMA no se importan**.
+- **Pantalla de Novedades:** al actualizar, la app detecta el cambio de versión y la muestra una sola vez; se puede volver a abrir desde el manual.
+- **Perfil:** foto (del teléfono o la de tu cuenta de Google), nombre y estado de YouTube Music en un solo lugar. Un solo botón: «Iniciar sesión con Google» o «Cerrar sesión». La foto y el nombre se quedan solo en el teléfono.
+- **Mi Wrapped:** resumen anual de tus escuchas (canciones y artistas más escuchados, minutos, días activos), calculado en el teléfono. El del año en curso se crea desde el 8 de diciembre.
+- **Importar listas de Spotify y Deezer:** enlace de Deezer (lista o perfil con sus playlists públicas), CSV o ZIP de Spotify (Exportify), playlists y favoritas de YouTube Music, o texto «Artista - Título». «Crear la lista y descargar todo» convierte cada playlist en su propia lista; la búsqueda va 3 a la vez, muestra el tiempo estimado y no vuelve a bajar lo que ya tienes. Sigue en segundo plano con notificación, se guarda sola y se reanuda.
+- **«Descargar todas» de una playlist crea su lista:** pregunta si crear una lista nueva (con el nombre de la playlist) o añadir a una existente. En el modo Videos de Buscar hay también una pestaña **Playlists**, donde «Descargar todas» baja los **videos completos** (imagen y audio en un solo archivo): primero eliges cuáles videos, luego la resolución (360p, 480p, 720p o 1080p) y, si un video no la tiene, baja la más alta que no la pase. En Biblioteca › Videos, cada playlist queda en su carpeta con «Reproducir todo» y «Aleatorio».
+- **Más formatos y calidad real:** se importan FLAC, WAV y ALAC; cada canción muestra su calidad real. La importación entra a subcarpetas y a la tarjeta SD y avisa qué formatos no acepta.
+- **Portadas:** las canciones sin portada tienen un botón para agregarla (de tu teléfono o buscada por internet) que la guarda dentro del archivo (MP3, FLAC y M4A).
+- **Video:** descargar el video desde el reproductor, ver los descargados en Biblioteca y botón **Llenar / Ajustar** en pantalla completa que se recuerda.
+- **Descargas en bloque y atajos por actividad:** selecciona varias canciones y bájalas a una playlist; en Inicio hay atajos Gym, Fiesta, Cardio y Entrenamiento.
+- **Botón de Ko-fi** en Inicio y **mini reproductor sin abrir la pantalla completa** al tocar una canción en Biblioteca.
+- **Cambiar de canción deslizando** sobre la portada del tocadisco.
+- **Actualizador con barra de progreso y aviso para instalar:** descarga en segundo plano con barra en la notificación y avisa cuando está lista. Antes de instalar comprueba que venga por HTTPS desde GitHub, que su tamaño y su huella SHA-256 coincidan con los de GitHub, y que sea el mismo paquete, con la misma firma y un versionCode mayor.
+- **OfflineTune Car:** recibe todo lo anterior sin tocar la conexión con el coche. El manual incluye la parte de Velora Drive y el icono es el del volante neón.
+
+### Cambiado
+- **Icono nuevo** en OfflineTune.
+- **Inicio más limpio:** ya no hay una tarjeta fija arriba; la de Importar se cierra con la X.
+- **Diseño responsivo:** Perfil, Importar, Reproductor y Novedades se adaptan a celulares de 5", a la pantalla horizontal y a tablets, sin cortarse.
+
+### Corregido
+- Las notificaciones de descargas y los mensajes de error aparecían a veces en español con el teléfono en inglés (y al revés); ahora siguen el idioma elegido.
+
 ## [2.4.10] - 2026-11-28
 
 ### Corregido

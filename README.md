@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/github/downloads/aceIHeiI/OfflineTune/total?label=descargas" alt="Descargas">
 </p>
 
-# 🪶 Pesa muy poco: unos 4.7 MB
+# 🪶 Pesa muy poco: unos 5.3 MB
 
 **OfflineTune** es un reproductor de música para Android pensado para escuchar **sin datos móviles**: en el metro, en el gimnasio o de viaje. Buscas una canción, la descargas una vez y es tuya para oírla cuando quieras.
 
@@ -21,9 +21,18 @@
 
 ## ⬇️ Descargar
 
-Descarga **`OfflineTune-v2.4.10.apk`** en **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)**. No necesitas nada más.
+Descarga **`OfflineTune-v4.5.0.apk`** en **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)**. No necesitas nada más.
+
+¿Vas a usarla en el coche con Velora Drive? Descarga **`OfflineTune-Car-v4.5.0.apk`** del mismo release (unos 6.4 MB; más abajo: [OfflineTune Car + Velora Drive](#-offlinetune-car--velora-drive)).
 
 ## 📱 Capturas
+
+<p align="center">
+  <img src="assets/v450-inicio.png" width="23%" alt="Inicio con la tarjeta para importar listas de Spotify y Deezer">
+  <img src="assets/v450-perfil-wrapped.png" width="23%" alt="Mi perfil con foto, nombre, cuenta de YouTube Music y Mi Wrapped">
+  <img src="assets/v450-importar-listas.png" width="23%" alt="Importar lista: enlace de Deezer, CSV o ZIP de Spotify, texto Artista - Título">
+  <img src="assets/v450-novedades.png" width="23%" alt="Pantalla de Novedades que sale una vez al actualizar">
+</p>
 
 <p align="center">
   <img src="assets/v24-1-inicio.jpg" width="23%" alt="Inicio: accesos rápidos, tus listas y lo último que descargaste">
@@ -42,20 +51,44 @@ Descarga **`OfflineTune-v2.4.10.apk`** en **[Releases](https://github.com/aceIHe
   <img src="assets/v244-mini-estilos.jpg" width="100%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
 
-## 🆕 Nuevo en la 2.4.10
+## 🆕 Nuevo en la 4.5.0
 
-Nuevo en la 2.4.10: el título del video y los títulos de los relacionados ya se leen bien en la pantalla de Video.
+- 🌐 **Todo en español e inglés:** la app y el manual siguen el idioma de tu teléfono, o el que elijas en **Ajustes › Apariencia › Idioma**. Sin textos mezclados.
+- 📖 **Manual de usuario completo** (botón del librito, junto a Ko-fi y Ajustes). Empieza por **cómo traer tus listas de Spotify y Deezer** y explica los formatos: se importan **FLAC, WAV y ALAC (.m4a)**, además de MP3, M4A AAC, OPUS, OGG, AAC y WEBM. **DSD, APE y WMA no se importan.**
+- 📣 **Novedades:** al actualizar, la app detecta el cambio de versión y muestra **una sola vez** lo nuevo. Puedes volver a abrirlo desde el manual.
+- 👤 **Perfil:** toca el círculo a la izquierda de «Inicio» para elegir tu foto y tu nombre (se quedan solo en tu teléfono) y ver si YouTube Music está conectado. Un solo botón para iniciar o cerrar sesión.
+- 🎁 **Mi Wrapped:** tu resumen del año (canciones y artistas más escuchados, minutos y días activos), hecho en tu teléfono con tu historial de escucha, sin enviar nada fuera. El del año en curso se crea desde el 8 de diciembre.
+- 📥 **Importar listas de Spotify y Deezer:** enlace de Deezer (de una lista o de un perfil, con sus playlists públicas), CSV o ZIP de Spotify (Exportify), tus playlists de YouTube Music o texto «Artista - Título». Cada playlist se vuelve su propia lista con un toque, la búsqueda va 3 a la vez y no baja lo que ya tienes. Sigue en segundo plano con notificación.
+- ⬇️ **«Descargar todas» crea su lista:** al descargar una playlist de YouTube, la app pregunta si crear una lista nueva con su nombre o añadir a una existente. En el modo **Videos** de Buscar hay también una pestaña **Playlists**. Ahí «Descargar todas» baja los **videos completos**: eliges cuáles, la resolución (360p, 480p, 720p o 1080p), recibes un solo aviso al terminar y en Biblioteca › Videos cada playlist queda en su carpeta con «Reproducir todo» y «Aleatorio».
+- 📱 **Responsivo:** Perfil, Importar, Reproductor y Novedades se adaptan a celulares de 5", horizontales y tablets.
+- ↔️ **Cambia de canción deslizando** sobre la portada del tocadisco.
+- ☕ **Botón de Ko-fi** en Inicio, junto al manual y Ajustes.
+- ✅ **Actualizador con barra de progreso y aviso para instalar:** descarga por HTTPS desde GitHub con barra en la notificación y, antes de instalar, comprueba el tamaño y la huella SHA-256 contra GitHub, que sea el mismo paquete, con la misma firma y una versión más nueva.
+- 🆕 **Icono nuevo.** Todo es local: tus listas, tu perfil y tu Wrapped viven solo en tu teléfono.
 
-actualización:2.4.9
+## 🚗 OfflineTune Car + Velora Drive
 
-- 🎬 **En Video, los mismos controles que en Canción:** velocidad, temporizador, repetir A-B, tono, ecualizador, bajos, virtualizador y reverberación. **Omitir silencios** tiene en Video su propio botón, apagado de fábrica.
-- 🎛️ **Tu ecualizador, desde la primera canción:** lo que dejaste guardado se aplica solo al abrir la app.
-- 📖 **Manual en español e inglés** dentro de la app: cambia solo con el idioma que elijas.
-- 🖼️ **Portadas privadas:** las nuevas se guardan en la carpeta privada de la app. Si le das acceso a tus archivos, deja además una copia en Música para recuperarlas al reinstalar.
-- ✅ **Actualizador con verificación:** antes de instalar comprueba que la descarga venga por HTTPS desde GitHub, que su tamaño y su huella SHA-256 coincidan, y que sea la misma app, con la misma firma y una versión más nueva.
-- 🎤 **Artista y título:** si un archivo no trae etiquetas, la app los separa del nombre (`Artista - Título`).
-- 📁 **Cambia de carpeta sin perder música:** al mover tus canciones se quedan en la carpeta que elegiste y siguen ahí aunque desinstales la app.
-- 🔠 **Pantallas chicas y letra grande:** los botones ya no se aplastan ni parten las palabras.
+**OfflineTune Car** es la misma OfflineTune de arriba, más la conexión con **Velora Drive** para ver videos y controlar la música desde el estéreo del coche, y la convivencia con **Android Auto**. Es una app aparte (`com.offlinetune.app.car`): se instala junto a la principal y tiene su propio icono, el del volante neón. No incluye nada más que eso.
+
+Con la 4.5.0, OfflineTune Car recibe todo lo nuevo de OfflineTune (Perfil, Mi Wrapped, importar listas de Spotify y Deezer, diseño responsivo, «Descargar todas» crea su lista, pestaña Playlists en Videos, manual y Novedades en español e inglés) **sin cambiar la conexión con el coche**. Además:
+
+- 📺 **Video encima de Android Auto:** el video se abre en el estéreo y con un toque pasa a ventana flotante para seguir viendo el mapa.
+- 🎛️ **Botones de medios:** con un video en el coche, los botones de Android Auto, el volante y los auriculares mueven el video, no la música.
+- 📖 **El manual incluye la parte de Velora Drive:** cómo enlazar, qué revisar si no conecta y los límites de la red automática.
+- 🔄 Su propio actualizador (con la misma verificación) busca `OfflineTune-Car-v…apk` en Releases.
+
+**Velora Drive no cambia: sigue siendo la 1.0.3.** Se descarga en **[VeloraDrive › Releases](https://github.com/aceIHeiI/VeloraDrive/releases/latest)**. [Aquí se explica todo el sistema](https://github.com/aceIHeiI/VeloraDrive).
+
+<p align="center">
+  <img src="assets/car-1-ajustes-conexion.jpg" width="23%" alt="Ajustes de OfflineTune Car: tarjeta Conexión con el coche">
+  <img src="assets/car-2-ver-en-el-coche.jpg" width="23%" alt="Ver en el coche desde OfflineTune Car">
+  <img src="assets/car-3-velora-principal.jpg" width="23%" alt="Velora Drive en el estéreo">
+  <img src="assets/v244-android-auto-2.jpg" width="23%" alt="Video sobre Android Auto">
+</p>
+
+> ⚠️ **No veas videos manejando.**
+
+> ℹ️ OfflineTune (la principal) **no** pone video sobre Android Auto ni incluye la conexión con el coche. Eso lo hace OfflineTune Car con Velora Drive.
 
 ## ✨ Todo lo que hace
 
@@ -63,7 +96,9 @@ actualización:2.4.9
 - 📥 **Descarga música de YouTube** con portada, artista y género.
 - ✈️ **100% offline:** lo descargado suena sin conexión.
 - 🔔 **Descargas masivas tranquilas:** de 3 en 3, con un solo aviso y botón para cancelar.
-- 📂 **Importa tu música:** agrega los MP3 o M4A que ya tienes en el teléfono.
+- 📂 **Importa tu música:** agrega los archivos que ya tienes en el teléfono (también de subcarpetas y de la tarjeta SD): MP3, M4A AAC, OPUS, OGG, AAC, WEBM y los de alta resolución FLAC, WAV y ALAC. Cada canción muestra su calidad real.
+- 📥 **Importa tus listas** de Spotify y Deezer.
+- 🖼️ **Portadas:** las canciones sin portada tienen un botón para agregarla (de tu teléfono o buscada por internet) y se guarda dentro del archivo.
 - 🎤 **Página del artista:** toca un artista en Buscar y abre su canal con **Principal**, **Videos** y **Playlists**.
 - 🎶 **Cola automática:** al acabar tu lista, sigue con canciones parecidas.
 
@@ -75,38 +110,36 @@ actualización:2.4.9
 - ⏯️ **Recuerda tu posición:** sigue donde te quedaste.
 
 **Video**
-- 🎬 Mira videos dentro de la app con pantalla completa, subtítulos, imagen en imagen y audio con la pantalla apagada, o descárgalos para verlos sin internet.
+- 🎬 Mira videos dentro de la app con pantalla completa, **Llenar** o **Ajustar**, subtítulos, imagen en imagen y audio con la pantalla apagada, o descárgalos para verlos sin internet.
 
 > ⚠️ **No veas videos manejando.**
 
 **A tu gusto**
-- 🏠 **Inicio** con seguir escuchando, Mix del día, tus listas y lo último que descargaste.
+- 🏠 **Inicio** con seguir escuchando, Mix del día, atajos por actividad (Gym, Fiesta, Cardio y Entrenamiento), tus listas y lo último que descargaste.
 - 📋 **Listas inteligentes:** más escuchadas, añadidas recientemente, sin escuchar y más.
-- 📈 **Estadísticas** de reproducción y racha de días.
+- 📈 **Estadísticas** de reproducción y racha de días, y tu **Wrapped** anual.
 - 🎨 **Mini reproductor con 3 estilos:** tarjeta flotante, barra plana o color de la portada.
 - ✨ **Efecto cristal** en la barra de abajo (se puede apagar).
 - 🌙 **Temas** Claro, Oscuro y AMOLED, con 8 colores, uno automático o el que tú elijas.
 - 📱 **Widget** con controles, progreso y el color de la portada.
 - 💾 **Copia de seguridad:** exporta tu biblioteca y tus listas, y recupera los audios con un botón.
-- 🌎 **Español / English.**
+- 🌎 **Español / English**, y un manual dentro de la app en los dos idiomas.
 
 ## 📲 Instalación
 
-1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v2.4.10.apk`.
+1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.0.apk` (o `OfflineTune-Car-v4.5.0.apk` si la usarás con Velora Drive).
 2. Ábrelo en tu teléfono y permite instalar apps de fuentes desconocidas si te lo pide.
 3. Para actualizar, instala la versión nueva encima: **no pierdes tus canciones**.
 
 ### 🔔 Actualizaciones
 
-La app te avisa cuando hay una versión nueva y puedes instalarla desde **Ajustes › Acerca de y ayuda**.
+La app te avisa cuando hay una versión nueva y la descarga con una barra de progreso en la notificación. Antes de instalar la comprueba (HTTPS, tamaño, SHA-256, mismo paquete, misma firma y versión más nueva) y te avisa cuando está lista. También puedes revisarlo desde **Ajustes › Acerca de y ayuda**.
 
 También puedes usar **[Obtainium](https://github.com/ImranR98/Obtainium)**: instálalo, toca **Agregar app** y pega:
 
 ```
 https://github.com/aceIHeiI/OfflineTune
 ```
-
-> ℹ️ Esta app **no** pone video sobre Android Auto. Eso lo hacen **OfflineTune Car** y **Velora Drive** juntos: [aquí se explica](https://github.com/aceIHeiI/VeloraDrive).
 
 ## ⭐ ¿Te sirve?
 
