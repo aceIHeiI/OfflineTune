@@ -150,3 +150,20 @@ La app te avisa cuando hay una versión nueva y la descarga con una barra de pro
 
 También puedes usar **[Obtainium](https://github.com/ImranR98/Obtainium)**: instálalo, toca **Agregar app** y pega:
 
+```
+https://github.com/aceIHeiI/OfflineTune
+```
+
+## ⭐ ¿Te sirve?
+
+Si te sirve la app, una estrellita en GitHub ayuda a que más gente la encuentre. 💜
+
+## 💬 ¿Errores o ideas?
+
+Abre un **[Issue](https://github.com/aceIHeiI/OfflineTune/issues)** y cuéntame qué pasó o qué te gustaría ver. ¡Leo todos!
+
+## ☕ Apoya el proyecto
+
+OfflineTune la hago yo solo en mi tiempo libre. Si te sirve, un café en **[Ko-fi](https://ko-fi.com/iheii)** me ayuda a mantenerla gratis y sin anuncios.
+
+Cada persona es responsable del uso que le da a la app y de cumplir las leyes de su país.
