@@ -2,6 +2,39 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.3] - 2026-12-11
+
+Un solo APK para el celular. **OfflineTune Car ya no existe.** Quítala e instala OfflineTune 4.5.3: tus canciones quedan en tu carpeta, no se borran. Por seguridad, haz una copia de seguridad antes, por si acaso.
+
+### Añadido
+- **Transmitir por Chromecast:** si hay una TV con Chromecast en tu WiFi, manda una canción o video a la TV desde el menú ⋯. El celular queda como control.
+- **En el coche con Velora Drive:** viene dentro de OfflineTune, apagada de fábrica. Se activa en Ajustes › Reproducción › Conexión con el coche y se queda activada. Solo funciona con Velora Drive 1.0.3. Si en 5 minutos no se conecta ningún coche, se apaga sola.
+- **Ver en la TV:** emparejas el celular con OfflineTune TV una vez (código de 6 dígitos o QR) y mandas música o video a la tele por tu WiFi, sin internet, sin cuentas y sin Cast. Apagado de fábrica.
+- **Idioma preferido de audio** (Ajustes › Descargas), al descargar y al escuchar en línea.
+- **Vinilo mejorado** (el mismo tocadisco), **letra con salto por línea** (toca una línea y la canción salta a ese momento, y la que suena se resalta), botón **Traducir** (se guarda para usarla sin internet) e interruptor **«Mostrar letra debajo del vinilo»**, apagado de fábrica.
+- **Favoritos «En línea»** sin descargar (Biblioteca › En línea).
+- **Widget con barra para saltar**, con -10/+10 segundos y tamaños chico, mediano y grande.
+- **Inicio con carrusel de mixes, Biblioteca en tarjetas**, calidad real de cada canción e icono cambiable.
+- **Manual con índice y buscador**, con las secciones nuevas «Transmitir a TV» e «Idioma de audio».
+- **Aviso de versión nueva al abrir la app**, sin descargar nada sin preguntar.
+- **Botón de Facebook** en Inicio y en Ajustes › Acerca de y ayuda.
+
+### Corregido
+- **Importar Spotify en español:** los ZIP o CSV de Exportify con columnas en español ya se importan con el artista correcto; si un archivo no se puede leer, la app dice por qué.
+
+### Quitado
+- **Tidal y Qobuz** (y la opción de poner la dirección de un servidor). Queda JioSaavn como alta calidad, cuando esté disponible.
+
+## [TV 1.0.0] - 2026-12-11
+
+Primera versión de **OfflineTune TV** (Android TV, Google TV y Fire TV), app aparte con su propio release (`tv-v1.0.0`).
+
+### Añadido
+- Inicio, menú lateral adaptable (720p, 1080p y 4K), Buscar con control, voz o escribiendo desde el celular con un QR.
+- Reproductor de música con disco, cola y karaoke; video hasta 4K; Biblioteca, Listas, Descargas e Historial; TV en vivo; cuenta de YouTube con código o QR (nunca escribes tu contraseña en la tele).
+- Recibe música y video desde OfflineTune 4.5.3 o una versión más nueva del celular, por WiFi, sin internet, sin cuentas y sin Cast.
+- Salvapantallas, color de acento, español / English y actualizador propio con verificación de HTTPS, tamaño, SHA-256, paquete y firma.
+
 ## [4.5.0] - 2026-12-05
 
 Reúne todo lo probado desde la 2.4.10 hasta esta versión, en **OfflineTune** y en **OfflineTune Car**. Velora Drive no cambia (sigue en la 1.0.3).
