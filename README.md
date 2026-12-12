@@ -19,7 +19,7 @@
 
 ✅ Sin anuncios  ✅ Sin suscripciones  ✅ Sin límite de canciones
 
-Pesa unos 2.1 MB más que la 4.5.0 (unos 5.3 MB) porque trae lo nuevo desde entonces. Lo que más pesa es el código de las funciones nuevas (Transmitir por Chromecast, Ver en la TV, el vinilo y la letra, las fuentes de audio y la conexión con el coche, que antes era otra app) y los iconos alternativos; el manual con índice y buscador en español e inglés suma muy poco.
+La 4.5.0 pesaba unos 5.3 MB; esta 4.5.3 pesa unos 7.4 MB, unos 2.1 MB más, porque trae lo nuevo desde entonces. Lo que más pesa es el código de las funciones nuevas (Transmitir por Chromecast, Ver en la TV, el vinilo y la letra, las fuentes de audio y la conexión con el coche, que antes era otra app) y los iconos alternativos; el manual con índice y buscador en español e inglés suma muy poco.
 
 ## ⬇️ Descargar
 
