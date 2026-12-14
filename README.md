@@ -13,20 +13,32 @@
   <img src="https://img.shields.io/github/downloads/aceIHeiI/OfflineTune/total?label=descargas" alt="Descargas">
 </p>
 
-# 🪶 Pesa poco: unos 7.4 MB
+# 🪶 Pesa poco: unos 7.5 MB
 
 **OfflineTune** es un reproductor de música para Android pensado para escuchar **sin datos móviles**: en el metro, en el gimnasio o de viaje. Buscas una canción, la descargas una vez y es tuya para oírla cuando quieras.
 
 ✅ Sin anuncios  ✅ Sin suscripciones  ✅ Sin límite de canciones
 
-La 4.5.0 pesaba unos 5.3 MB; esta 4.5.3 pesa unos 7.4 MB, unos 2.1 MB más, porque trae lo nuevo desde entonces. Lo que más pesa es el código de las funciones nuevas (Transmitir por Chromecast, Ver en la TV, el vinilo y la letra, las fuentes de audio y la conexión con el coche, que antes era otra app) y los iconos alternativos; el manual con índice y buscador en español e inglés suma muy poco.
+📦 **Cuánto pesa la app:** unos 7.5 MB. La 4.5.0 pesaba unos 5.3 MB. Los 2.2 MB de más son funciones que se sumaron desde entonces:
+- **Unos 1.3 MB:** transmitir a la TV (Chromecast y DLNA), Ver en la TV, el vinilo y la letra, las fuentes de audio y la conexión con el coche, que antes era otra app.
+- **Unos 0.7 MB:** iconos alternativos, imágenes y textos.
+- **Unos 0.2 MB:** lo demás, incluido el manual en español e inglés.
+
+<details><summary>🇬🇧 How big the app is</summary>
+
+📦 **How big the app is:** about 7.5 MB. Version 4.5.0 was about 5.3 MB. The extra 2.2 MB are features added since then:
+- **About 1.3 MB:** casting to the TV (Chromecast and DLNA), Watch on TV, the vinyl player and lyrics, the audio sources and the car connection, which used to be a separate app.
+- **About 0.7 MB:** alternative icons, images and texts.
+- **About 0.2 MB:** everything else, including the manual in Spanish and English.
+
+</details>
 
 ## ⬇️ Descargar
 
 | Para | Archivo | Tamaño | Dónde |
 |---|---|---|---|
-| 📱 **Celular** | **`OfflineTune-v4.5.3.apk`** | unos 7.4 MB | **[Releases › 4.5.3](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
-| 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.0.apk`** | unos 5.5 MB | **[Releases › TV 1.0.0](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.0)** |
+| 📱 **Celular** | **`OfflineTune-v4.5.4.apk`** | unos 7.5 MB | **[Releases › 4.5.4](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
+| 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.1.apk`** | unos 5.5 MB | **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)** |
 
 El APK del celular ya trae **todo**, también la conexión con el coche (Velora Drive). **Ya no hay APK de Car aparte.**
 
@@ -52,7 +64,39 @@ El APK del celular ya trae **todo**, también la conexión con el coche (Velora 
   <img src="assets/v244-mini-estilos.jpg" width="46%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
 
-## 🆕 Nuevo en la 4.5.3
+## 🆕 Nuevo en la 4.5.4
+
+- 📺 **Chromecast y ahora DLNA:** transmite a tu Chromecast y también a TV con DLNA (por ejemplo LG SmartShare).
+- ↕️ **Cola de la TV:** elige la resolución de cada video y ordénala.
+- ➖ **Barra de la TV minimizada:** la TV sigue sonando mientras usas la app.
+- ♾️ **Búsquedas que cargan más** al bajar.
+- 🏃 **Títulos que corren** para leerlos completos.
+- 🎤 **En la tele:** letra estilo karaoke también en los videos.
+
+<p align="center">
+  <img src="assets/v454-novedades.png" width="23%" alt="Novedades de la 4.5.4">
+  <img src="assets/v454-busqueda.png" width="23%" alt="Búsqueda de videos con títulos que corren">
+  <img src="assets/v454-control-tv.png" width="23%" alt="Control de la TV desde el celular">
+</p>
+
+<p align="center">
+  <img src="assets/v454-tv-letra.png" width="70%" alt="OfflineTune TV con la letra bajo el video">
+</p>
+
+Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.4](https://github.com/aceIHeiI/OfflineTune/releases/tag/v4.5.4).
+
+<details><summary>🇬🇧 New in 4.5.4</summary>
+
+- 📺 **Chromecast and now DLNA:** cast to your Chromecast and also to DLNA TVs (for example LG SmartShare).
+- ↕️ **TV queue:** pick each video's resolution and reorder it.
+- ➖ **Minimized TV bar:** the TV keeps playing while you use the app.
+- ♾️ **Searches load more** as you scroll.
+- 🏃 **Scrolling titles** so you can read them in full.
+- 🎤 **On the TV:** karaoke-style lyrics on videos too.
+
+</details>
+
+## 🕘 Lo que llegó en la 4.5.3
 
 - 📡 **Transmitir por Chromecast:** si hay una TV con Chromecast en tu WiFi, manda una canción o video a la TV desde el menú ⋯. El celular queda como control.
 - 💿 **Vinilo mejorado**, **letra con salto por línea**, botón **Traducir** e interruptor **«Mostrar letra debajo del vinilo»** (apagado de fábrica).
@@ -67,7 +111,7 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 
 ## 📺 OfflineTune TV
 
-**OfflineTune TV** es la app para la tele (Android TV, Google TV y Fire TV), con el control remoto: Inicio, Buscar (también con voz o escribiendo desde el celular), reproductor con karaoke, video hasta 4K, Biblioteca, listas, TV en vivo y tu cuenta de YouTube con código o QR. Con OfflineTune en el celular, la emparejas una vez y le mandas música o videos por tu WiFi. Descárgala en **[Releases › TV 1.0.0](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.0)**.
+**OfflineTune TV** es la app para la tele (Android TV, Google TV y Fire TV), con el control remoto: Inicio, Buscar (también con voz o escribiendo desde el celular), reproductor con karaoke, video hasta 4K, Biblioteca, listas, TV en vivo y tu cuenta de YouTube con código o QR. Con OfflineTune en el celular, la emparejas una vez y le mandas música o videos por tu WiFi. Descárgala en **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)**.
 
 ## 🚗 En el coche con Velora Drive
 
@@ -85,7 +129,7 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 
 > ⚠️ **No veas videos manejando.**
 
-> ℹ️ **OfflineTune Car ya no existe.** Quítala e instala OfflineTune 4.5.3: tus canciones quedan en tu carpeta, no se borran. Por seguridad, haz una copia de seguridad antes, por si acaso.
+> ℹ️ **OfflineTune Car ya no existe.** Quítala e instala la versión más reciente de OfflineTune: tus canciones quedan en tu carpeta, no se borran. Por seguridad, haz una copia de seguridad antes, por si acaso.
 
 ## 🕘 Lo que llegó en la 4.5.0
 
@@ -113,7 +157,7 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 **Reproducción**
 - 💿 **Vinilo mejorado** en el reproductor.
 - 🎤 **Letras sincronizadas** con modo karaoke, **salto por línea** y botón **Traducir**.
-- 📡 **Transmitir por Chromecast** a una TV, con el celular como control.
+- 📡 **Transmitir por Chromecast o DLNA** a una TV, con el celular como control.
 - 🔈 **Idioma preferido de audio** al descargar y al escuchar en línea.
 - 📊 **Forma de onda interactiva:** toca cualquier punto para saltar ahí.
 - 🔊 **Volumen parejo:** iguala el volumen entre canciones.
@@ -139,10 +183,10 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 
 ## 📲 Instalación
 
-1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.3.apk`. Es el único archivo que necesitas para el celular.
+1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.4.apk`. Es el único archivo que necesitas para el celular.
 2. Ábrelo en tu teléfono y permite instalar apps de fuentes desconocidas si te lo pide.
 3. Para actualizar, instala la versión nueva encima: **no pierdes tus canciones**.
-4. Para la tele, descarga `OfflineTune-TV-v1.0.0.apk` de su [release](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.0).
+4. Para la tele, descarga `OfflineTune-TV-v1.0.1.apk` de su [release](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1).
 
 ### 🔔 Actualizaciones
 

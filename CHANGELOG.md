@@ -2,6 +2,38 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.4] - 2026-12-14
+
+### Añadido
+- **Chromecast y ahora DLNA:** «Transmitir» reúne en una sola lista tu Chromecast, las TV con DLNA (nuevo, por ejemplo LG SmartShare) y OfflineTune TV.
+- **Cola de la TV:** con DLNA y Chromecast la ordenas arrastrando las tres barritas; con OfflineTune TV, con las flechas. Eliges la resolución de cada video.
+- **Barra de la TV minimizada:** cierra el control y queda una barra; su X la reduce a un botón y la TV sigue sonando.
+- **1440p y 4K (experimental)** por DLNA y Chromecast. Si la TV no puede, baja a 1080p y avisa.
+- **Búsquedas que cargan más** al bajar, en canciones, listas y videos.
+- **Títulos que corren:** el que no cabe se desliza despacio; el que cabe se queda quieto. Los títulos de video van en una línea.
+- Manual y pantalla de Novedades al día, con la explicación de cuánto pesa la app (unos 7.5 MB; 2.2 MB más que la 4.5.0 por las funciones sumadas desde entonces).
+
+### Corregido
+- Al enviar a la TV ya no hereda el minuto del video anterior.
+- Aviso cuando una canción está dañada o incompleta, con «Bajar otra vez».
+- Si se corta la red, la app reintenta sola y retoma en el mismo punto.
+
+### English
+- Added: DLNA TVs in “Cast”, next to Chromecast; reorder the TV queue and pick each video's resolution; minimized TV bar; experimental 1440p/4K over DLNA and Chromecast; searches load more; scrolling titles; the manual and What's New explain the app size (about 7.5 MB, 2.2 MB more than 4.5.0).
+- Fixed: the TV no longer inherits the previous video's minute; notice for damaged songs; automatic retry when the network drops.
+
+## [TV 1.0.1] - 2026-12-14
+
+- **Letra estilo karaoke también en video**, en una franja debajo, sin usar el celular.
+- **El menú del video se oculta solo** a los 4 segundos, aunque esté en pausa.
+- **La búsqueda carga más resultados** al llegar al final.
+- **Resolución desde el celular:** en la cola eliges la calidad de cada video (hace falta OfflineTune 4.5.4).
+- Corregido: al mandar un video desde el celular ya no empieza en el minuto del anterior.
+- Menú «Letra: Sí/No» y selección de botones más estables.
+
+### English
+- Karaoke-style lyrics on videos; the video menu hides itself; search loads more; resolution from the phone (needs OfflineTune 4.5.4); fixed the inherited minute; steadier lyrics menu and button focus.
+
 ## [4.5.3] - 2026-12-11
 
 Un solo APK para el celular. **OfflineTune Car ya no existe.** Quítala e instala OfflineTune 4.5.3: tus canciones quedan en tu carpeta, no se borran. Por seguridad, haz una copia de seguridad antes, por si acaso.
