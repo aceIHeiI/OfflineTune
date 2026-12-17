@@ -13,23 +13,25 @@
   <img src="https://img.shields.io/github/downloads/aceIHeiI/OfflineTune/total?label=descargas" alt="Descargas">
 </p>
 
-# 🪶 Pesa poco: unos 7.5 MB
+# 🪶 Pesa poco: unos 7.8 MB
 
 **OfflineTune** es un reproductor de música para Android pensado para escuchar **sin datos móviles**: en el metro, en el gimnasio o de viaje. Buscas una canción, la descargas una vez y es tuya para oírla cuando quieras.
 
 ✅ Sin anuncios  ✅ Sin suscripciones  ✅ Sin límite de canciones
 
-📦 **Cuánto pesa la app:** unos 7.5 MB. La 4.5.0 pesaba unos 5.3 MB. Los 2.2 MB de más son funciones que se sumaron desde entonces:
+📦 **Cuánto pesa la app:** unos 7.8 MB. La 4.5.0 pesaba unos 5.3 MB. Los 2.5 MB de más son funciones que se sumaron desde entonces:
 - **Unos 1.3 MB:** transmitir a la TV (Chromecast y DLNA), Ver en la TV, el vinilo y la letra, las fuentes de audio y la conexión con el coche, que antes era otra app.
 - **Unos 0.7 MB:** iconos alternativos, imágenes y textos.
 - **Unos 0.2 MB:** lo demás, incluido el manual en español e inglés.
+- **Unos 242 KB:** lo nuevo de la 4.5.5 (radio, podcasts, reproductor nuevo, Descargar álbum y más).
 
 <details><summary>🇬🇧 How big the app is</summary>
 
-📦 **How big the app is:** about 7.5 MB. Version 4.5.0 was about 5.3 MB. The extra 2.2 MB are features added since then:
+📦 **How big the app is:** about 7.8 MB. Version 4.5.0 was about 5.3 MB. The extra 2.5 MB are features added since then:
 - **About 1.3 MB:** casting to the TV (Chromecast and DLNA), Watch on TV, the vinyl player and lyrics, the audio sources and the car connection, which used to be a separate app.
 - **About 0.7 MB:** alternative icons, images and texts.
 - **About 0.2 MB:** everything else, including the manual in Spanish and English.
+- **About 242 KB:** what is new in 4.5.5 (radio, podcasts, new player, Download album and more).
 
 </details>
 
@@ -37,7 +39,7 @@
 
 | Para | Archivo | Tamaño | Dónde |
 |---|---|---|---|
-| 📱 **Celular** | **`OfflineTune-v4.5.4.apk`** | unos 7.5 MB | **[Releases › 4.5.4](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
+| 📱 **Celular** | **`OfflineTune-v4.5.5.apk`** | unos 7.8 MB | **[Releases › 4.5.5](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
 | 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.1.apk`** | unos 5.5 MB | **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)** |
 
 El APK del celular ya trae **todo**, también la conexión con el coche (Velora Drive). **Ya no hay APK de Car aparte.**
@@ -183,7 +185,7 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 
 ## 📲 Instalación
 
-1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.4.apk`. Es el único archivo que necesitas para el celular.
+1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.5.apk`. Es el único archivo que necesitas para el celular.
 2. Ábrelo en tu teléfono y permite instalar apps de fuentes desconocidas si te lo pide.
 3. Para actualizar, instala la versión nueva encima: **no pierdes tus canciones**.
 4. Para la tele, descarga `OfflineTune-TV-v1.0.1.apk` de su [release](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1).
