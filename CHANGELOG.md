@@ -2,6 +2,27 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.5] - 2026-12-16
+
+### Añadido
+- **Reproductor nuevo:** la barra de avanzar es una onda con el color de la portada, que se dibuja con el sonido real mientras suena. Modo minimalista opcional.
+- **Descargar álbum:** marcas las canciones que quieres y bajan con álbum, año y número de pista.
+- **Radio del mundo, podcasts por RSS y videos en vivo.**
+- **Inicio con sugerencias, mixes por ánimo, artistas que sigues** y una mezcla de parecidas mucho mejor.
+- **Suscripciones de YouTube** (solo lectura, con la sesión que ya iniciaste).
+- **Ruta del audio** y fuentes con licencia abierta (apagadas de fábrica), con descarga en FLAC cuando la licencia lo permite.
+- **Extensiones de fuentes:** agregas las tuyas; la app no trae ni recomienda ninguna.
+- Aviso de FLAC dudoso, carpeta de videos, portada a elegir al descargar, listas M3U y más botones en la pantalla de bloqueo.
+- Manual y pantalla de Novedades al día. La app pesa unos 7.8 MB: unos 242 KB (1 KB = 1024 bytes) más que la 4.5.4, por todo lo de arriba.
+
+### Cambiado
+- La onda ya no se calcula al descargar: empieza vacía y se dibuja al sonar. Se quitaron los botones de generar y regenerar ondas.
+- Tus archivos con álbum o portada puestos por otra app se respetan.
+
+### English
+- Added: new player with a waveform drawn as the song plays and an optional minimal mode; Download album; world radio, RSS podcasts and live videos; Home suggestions, mood mixes, followed artists and a better similar-songs mix; YouTube subscriptions (read-only); audio path and open-license sources with FLAC when the license allows it; source extensions (none included); doubtful-FLAC notice, videos folder, cover choice on download, M3U lists and more lock-screen buttons. The app is about 7.8 MB, about 242 KB more than 4.5.4.
+- Changed: the waveform is no longer computed on download and the generate/regenerate buttons are gone; albums and covers set by other apps are respected.
+
 ## [4.5.4] - 2026-12-14
 
 ### Añadido
