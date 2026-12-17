@@ -66,7 +66,37 @@ El APK del celular ya trae **todo**, también la conexión con el coche (Velora 
   <img src="assets/v244-mini-estilos.jpg" width="46%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
 
-## 🆕 Nuevo en la 4.5.4
+## 🆕 Nuevo en la 4.5.5
+
+- 📻 **Radio del mundo, podcasts y videos en vivo.**
+- 🌊 **Reproductor nuevo:** la onda se dibuja mientras suena la canción. Modo minimalista opcional.
+- 💿 **Descargar álbum**, eligiendo las canciones.
+- 🎭 **Inicio con sugerencias**, mixes por ánimo y artistas que sigues.
+- 📺 **Tus suscripciones de YouTube.**
+- 🎼 **Ruta del audio** y FLAC cuando la licencia lo permite.
+
+<p align="center">
+  <img src="assets/v455-inicio.png" width="19%" alt="Inicio con sugerencias, radio y podcasts">
+  <img src="assets/v455-reproductor.png" width="19%" alt="Reproductor nuevo con la onda">
+  <img src="assets/v455-descargar-album.png" width="19%" alt="Descargar álbum eligiendo canciones">
+  <img src="assets/v455-radio.png" width="19%" alt="Radio del mundo">
+  <img src="assets/v455-listas-y-mixes.png" width="19%" alt="Listas y mixes por ánimo">
+</p>
+
+Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.5](https://github.com/aceIHeiI/OfflineTune/releases/tag/v4.5.5).
+
+<details><summary>🇬🇧 New in 4.5.5</summary>
+
+- 📻 **World radio, podcasts and live videos.**
+- 🌊 **New player:** the waveform is drawn while the song plays. Optional minimal mode.
+- 💿 **Download album**, choosing the songs.
+- 🎭 **Home suggestions**, mood mixes and followed artists.
+- 📺 **Your YouTube subscriptions.**
+- 🎼 **Audio path**, and FLAC when the license allows it.
+
+</details>
+
+## 🕘 Lo que llegó en la 4.5.4
 
 - 📺 **Chromecast y ahora DLNA:** transmite a tu Chromecast y también a TV con DLNA (por ejemplo LG SmartShare).
 - ↕️ **Cola de la TV:** elige la resolución de cada video y ordénala.
