@@ -2,6 +2,32 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.6] - 2026-12-18
+
+### Añadido
+- **Inicio renovado:** el banner va debajo de «Seguir escuchando», con mosaicos de color para Gym, Fiesta, Cardio, Entrenamiento, Radio y Podcasts, y botones grandes de Aleatorio y Mix del día.
+- **Interfaz a tu gusto:** en Ajustes › Apariencia › Interfaz eliges qué se ve en Inicio, Buscar, Biblioteca y Listas, la portada del reproductor y qué carpetas aparecen. Modo minimalista solo en instalaciones nuevas.
+- **Listas** con tres pestañas (Mis listas, De YouTube e Inteligentes) y tarjeta de importar más chica. **Buscar álbum** en Biblioteca › Álbumes.
+- **Calidad del audio de 0 a 100** en la Ruta del audio, con la línea «Camino» y una insignia bajo el título (también en canciones descargadas). La fuente pone el techo y lo que altera el sonido después (Bluetooth, ecualizador, normalización) resta. Es una guía de la app, no una medición.
+- **Fuente propia por enlace** para quien ya tiene un servidor compatible (solo https, sin DRM). La app no incluye, no recomienda y no da direcciones de servidores ni de música.
+- **Guía de inicio actualizada** con el paso «Calidad del audio».
+- Manual y pantalla de Novedades al día. La app pesa unos 7.8 MB: unos 46 KB (1 KB = 1024 bytes) más que la 4.5.5, de los cuales unos 28 KB son el Inicio, la interfaz configurable, los álbumes y el buscador, y unos 18 KB la calidad de 0 a 100 con su insignia, la fuente por enlace y la guía.
+
+### Cambiado
+- **Descargar álbum** deja todas las canciones en el álbum elegido, aunque la etiqueta diga otro. Los álbumes con el mismo nombre y año ya no salen repetidos.
+- En Buscar los títulos van quietos, en dos líneas; en listas y reproductor se ocultan coletillas como «(Official Video)» (solo en pantalla).
+- La ventana «¿Qué portada dejo?» y los botones de «Del álbum» tienen un botón principal claro.
+
+### Corregido
+- La app ya no se cierra al responder «¿Qué portada dejo?».
+- El aviso de las descargas ya no se confunde con el del reproductor.
+- Con audio por Bluetooth ya no se añade la letra junto al artista en la pantalla de bloqueo (en algunos estéreos dejaba «Sin título»), y al cambiar de canción se vuelven a enviar los datos.
+
+### English
+- Added: new Home with colored tiles and big Shuffle and Daily mix buttons; configurable interface (Settings › Appearance › Interface) with a minimalist mode for new installs only; Playlists with three tabs and Search albums; 0-to-100 audio quality in the Audio path with the “Path” line and a badge under the title (also on downloaded songs); your own source by link for people who already have a compatible server (https only, no DRM; the app does not include, recommend or provide addresses); updated start guide. The app is about 7.8 MB, about 46 KB (1 KB = 1024 bytes) more than 4.5.5: about 28 KB for the Home, the interface, the albums and the search, and about 18 KB for the quality score with its badge, the source by link and the guide.
+- Changed: Download album keeps every song in the album you picked and repeated albums no longer show; Search titles stay still on two lines and tags like “(Official Video)” are hidden on screen; the cover window and “From the album” buttons have one clear main button.
+- Fixed: the app no longer closes on “Which cover should I keep?”; the download notice no longer mixes with the player one; Bluetooth no longer adds the lyrics line on the lock screen.
+
 ## [4.5.5] - 2026-12-16
 
 ### Añadido

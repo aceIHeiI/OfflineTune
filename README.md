@@ -24,6 +24,7 @@
 - **Unos 0.7 MB:** iconos alternativos, imágenes y textos.
 - **Unos 0.2 MB:** lo demás, incluido el manual en español e inglés.
 - **Unos 242 KB:** lo nuevo de la 4.5.5 (radio, podcasts, reproductor nuevo, Descargar álbum y más).
+- **Unos 46 KB:** lo nuevo de la 4.5.6 (1 KB = 1024 bytes): unos 28 KB por el Inicio nuevo, la interfaz configurable, los álbumes y el buscador, y unos 18 KB por la calidad de 0 a 100 con su insignia, la fuente propia por enlace y la guía de inicio, con el manual y las Novedades al día.
 
 <details><summary>🇬🇧 How big the app is</summary>
 
@@ -32,6 +33,7 @@
 - **About 0.7 MB:** alternative icons, images and texts.
 - **About 0.2 MB:** everything else, including the manual in Spanish and English.
 - **About 242 KB:** what is new in 4.5.5 (radio, podcasts, new player, Download album and more).
+- **About 46 KB:** what is new in 4.5.6 (1 KB = 1024 bytes): about 28 KB for the new Home, the configurable interface, the albums and the search, and about 18 KB for the 0-to-100 quality with its badge, your own source by link and the start guide, with the manual and What's new up to date.
 
 </details>
 
@@ -39,7 +41,7 @@
 
 | Para | Archivo | Tamaño | Dónde |
 |---|---|---|---|
-| 📱 **Celular** | **`OfflineTune-v4.5.5.apk`** | unos 7.8 MB | **[Releases › 4.5.5](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
+| 📱 **Celular** | **`OfflineTune-v4.5.6.apk`** | unos 7.8 MB | **[Releases › 4.5.6](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
 | 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.1.apk`** | unos 5.5 MB | **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)** |
 
 El APK del celular ya trae **todo**, también la conexión con el coche (Velora Drive). **Ya no hay APK de Car aparte.**
@@ -66,7 +68,51 @@ El APK del celular ya trae **todo**, también la conexión con el coche (Velora 
   <img src="assets/v244-mini-estilos.jpg" width="46%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
 
-## 🆕 Nuevo en la 4.5.5
+## 🆕 Nuevo en la 4.5.6
+
+- 🏠 **Inicio renovado:** mosaicos de color para Gym, Fiesta, Cardio, Entrenamiento, Radio y Podcasts, y dos botones grandes: Aleatorio y Mix del día.
+- 🧩 **Interfaz a tu gusto:** eliges qué se ve en Inicio, Buscar, Biblioteca y Listas, la portada del reproductor (vinilo girando, vinilo quieto o cuadrada) y qué carpetas aparecen. Modo minimalista solo en instalaciones nuevas.
+- 💿 **Descargar álbum** deja todo junto, los álbumes repetidos ya no salen dobles y hay **Buscar álbum**.
+- 🎯 **Calidad del audio a la vista:** si tienes música en alta calidad en tu teléfono, la reproduce y te muestra su calidad de 0 a 100, con una insignia bajo el título.
+- 🔗 **Fuente propia por enlace:** para quien ya tiene un servidor compatible, en Ajustes › Sonido y calidad › Fuentes de audio se pega su dirección (por ejemplo `https://mi-servidor.example.com/`, solo un ejemplo con forma de dirección). OfflineTune no incluye, no recomienda y no da direcciones de servidores ni de música.
+- 🧭 **Guía de inicio actualizada.**
+- 🔔 **Arreglos:** el aviso de las descargas, la ventana de portadas y los datos por Bluetooth.
+
+<p align="center">
+  <img src="assets/v456-inicio.png" width="23%" alt="Inicio renovado">
+  <img src="assets/v456-inicio-mosaicos.png" width="23%" alt="Mosaicos de color para Gym, Fiesta, Cardio y Entrenamiento">
+  <img src="assets/v456-interfaz.png" width="23%" alt="Ajustes de interfaz">
+  <img src="assets/v456-del-album.png" width="23%" alt="Botones «Del álbum»">
+</p>
+
+<p align="center">
+  <img src="assets/v456-calidad-reproductor.png" width="23%" alt="Reproductor con la insignia de calidad bajo el título">
+  <img src="assets/v456-ruta-del-audio.png" width="23%" alt="Ruta del audio con la calidad de 0 a 100">
+</p>
+
+**¿De verdad necesitas FLAC?** Antes de llenar tu teléfono, mira la guía: con Bluetooth, sin DAC y amplificador externos, con audífonos comunes o con ruido alrededor, casi seguro no vas a oír la diferencia frente a un AAC u Opus de buena calidad, y el FLAC pesa varias veces más.
+
+<p align="center">
+  <img src="assets/v456-necesitas-flac.png" width="70%" alt="Guía: ¿necesitas escuchar en FLAC?">
+</p>
+
+Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.6](https://github.com/aceIHeiI/OfflineTune/releases/tag/v4.5.6).
+
+<details><summary>🇬🇧 New in 4.5.6</summary>
+
+- 🏠 **A new Home:** colored tiles for Gym, Party, Cardio, Training, Radio and Podcasts, and two big buttons: Shuffle and Daily mix.
+- 🧩 **The interface your way:** choose what shows in Home, Search, Library and Playlists, the player cover (spinning vinyl, still vinyl or square) and which folders appear. Minimalist mode on new installs only.
+- 💿 **Download album** keeps everything together, repeated albums no longer show twice and there is **Search albums**.
+- 🎯 **Audio quality at a glance:** if you have high-quality music on your phone, it plays it and shows its quality from 0 to 100, with a badge under the title.
+- 🔗 **Your own source by link:** for people who already have a compatible server, in Settings › Sound and quality › Audio sources you paste its address (for example `https://my-server.example.com/`, just an example shaped like an address). OfflineTune does not include, recommend or provide addresses of servers or music.
+- 🧭 **Updated start guide.**
+- 🔔 **Fixes:** the download notice, the cover window and Bluetooth info.
+
+**Do you really need FLAC?** Before filling your phone, check the guide: over Bluetooth, without an external DAC and amplifier, with ordinary headphones or with noise around you, you almost certainly will not hear the difference compared with a good AAC or Opus file, and FLAC weighs several times more.
+
+</details>
+
+## 🕘 Lo que llegó en la 4.5.5
 
 - 📻 **Radio del mundo, podcasts y videos en vivo.**
 - 🌊 **Reproductor nuevo:** la onda se dibuja mientras suena la canción. Modo minimalista opcional.
