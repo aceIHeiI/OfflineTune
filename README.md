@@ -25,6 +25,7 @@
 - **Unos 0.2 MB:** lo demás, incluido el manual en español e inglés.
 - **Unos 242 KB:** lo nuevo de la 4.5.5 (radio, podcasts, reproductor nuevo, Descargar álbum y más).
 - **Unos 46 KB:** lo nuevo de la 4.5.6 (1 KB = 1024 bytes): unos 28 KB por el Inicio nuevo, la interfaz configurable, los álbumes y el buscador, y unos 18 KB por la calidad de 0 a 100 con su insignia, la fuente propia por enlace y la guía de inicio, con el manual y las Novedades al día.
+- **Unos 57 KB:** lo nuevo de la 4.5.8 (1 KB = 1024 bytes): unos 20 KB por la calidad de descarga, el fundido en el servicio y los arreglos, y unos 37 KB por las etiquetas con internet, las canciones repetidas, la microSD con carpetas extra y el actualizador que continúa, con el manual y las Novedades actualizados en español e inglés.
 
 <details><summary>🇬🇧 How big the app is</summary>
 
@@ -34,6 +35,7 @@
 - **About 0.2 MB:** everything else, including the manual in Spanish and English.
 - **About 242 KB:** what is new in 4.5.5 (radio, podcasts, new player, Download album and more).
 - **About 46 KB:** what is new in 4.5.6 (1 KB = 1024 bytes): about 28 KB for the new Home, the configurable interface, the albums and the search, and about 18 KB for the 0-to-100 quality with its badge, your own source by link and the start guide, with the manual and What's new up to date.
+- **About 57 KB:** what is new in 4.5.8 (1 KB = 1024 bytes): about 20 KB for download quality, crossfade in the service and fixes, and about 37 KB for the tags from the internet, duplicate songs, the microSD with extra folders and the resuming updater, with the manual and What's new updated in Spanish and English.
 
 </details>
 
@@ -41,7 +43,7 @@
 
 | Para | Archivo | Tamaño | Dónde |
 |---|---|---|---|
-| 📱 **Celular** | **`OfflineTune-v4.5.6.apk`** | unos 7.8 MB | **[Releases › 4.5.6](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
+| 📱 **Celular** | **`OfflineTune-v4.5.8.apk`** | unos 7.8 MB | **[Releases › 4.5.8](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
 | 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.1.apk`** | unos 5.5 MB | **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)** |
 
 El APK del celular ya trae **todo**, también la conexión con el coche (Velora Drive). **Ya no hay APK de Car aparte.**
@@ -68,7 +70,38 @@ El APK del celular ya trae **todo**, también la conexión con el coche (Velora 
   <img src="assets/v244-mini-estilos.jpg" width="46%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
 
-## 🆕 Nuevo en la 4.5.6
+## 🆕 Nuevo en la 4.5.8
+
+- 🏷️ **Etiquetas correctas con internet:** en Ajustes › Mantenimiento de biblioteca, la app busca el título, artista y álbum correctos de tus canciones y te los muestra; **nada cambia hasta que confirmas**, y se puede restaurar el último cambio.
+- 🧬 **Canciones repetidas:** junta las que tienes dos veces y propone conservar la de mejor calidad; tus listas y favoritos pasan a la que se queda.
+- 💾 **microSD y varias carpetas:** en Ajustes › Descargas eliges dónde se guardan las descargas nuevas (teléfono o tarjeta, Android 11 o superior) y qué carpetas lee la biblioteca.
+- 🔀 **Aleatorio** en las playlists de Buscar.
+- ⬇️ **Calidad de descarga** (Baja, Normal y Alta en Opus) y **fundido entre canciones** que también funciona con la pantalla apagada, en el coche y por Bluetooth.
+- 🔄 **Actualizador que continúa la descarga** si se corta el internet.
+- 🔧 **Arreglos:** el aviso «Sin conexión, reintentando…» ya no sale falso y los errores de reproducción quedan registrados.
+
+<p align="center">
+  <img src="assets/v458-etiquetas.png" width="23%" alt="Corregir etiquetas: propuestas para confirmar">
+  <img src="assets/v458-repetidas.png" width="23%" alt="Canciones repetidas: se conserva la de mejor calidad">
+  <img src="assets/v458-microsd.png" width="23%" alt="Ajustes › Descargas: memoria del teléfono o tarjeta microSD y carpetas">
+  <img src="assets/v458-aleatorio.png" width="23%" alt="Playlist de Buscar con el botón Aleatorio">
+</p>
+
+Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.8](https://github.com/aceIHeiI/OfflineTune/releases/tag/v4.5.8).
+
+<details><summary>🇬🇧 New in 4.5.8</summary>
+
+- 🏷️ **Right tags from the internet:** in Settings › Library maintenance, the app looks up the right title, artist and album for your songs and shows them; **nothing changes until you confirm**, and the last change can be restored.
+- 🧬 **Duplicate songs:** groups the ones you have twice and suggests keeping the best quality; your playlists and favorites move to the one that stays.
+- 💾 **microSD and several folders:** in Settings › Downloads you choose where new downloads are saved (phone or card, Android 11 or later) and which folders the library reads.
+- 🔀 **Shuffle** in Search playlists.
+- ⬇️ **Download quality** (Low, Normal and High in Opus) and **crossfade** that also works with the screen off, in the car and over Bluetooth.
+- 🔄 **Updater that resumes the download** if the internet drops.
+- 🔧 **Fixes:** the “No connection, retrying…” notice is no longer false and playback errors are logged.
+
+</details>
+
+## 🕘 Lo que llegó en la 4.5.6
 
 - 🏠 **Inicio renovado:** mosaicos de color para Gym, Fiesta, Cardio, Entrenamiento, Radio y Podcasts, y dos botones grandes: Aleatorio y Mix del día.
 - 🧩 **Interfaz a tu gusto:** eliges qué se ve en Inicio, Buscar, Biblioteca y Listas, la portada del reproductor (vinilo girando, vinilo quieto o cuadrada) y qué carpetas aparecen. Modo minimalista solo en instalaciones nuevas.

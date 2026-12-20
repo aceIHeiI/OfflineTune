@@ -2,6 +2,27 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.8] - 2026-12-19
+
+### Añadido
+- **Etiquetas correctas con internet:** busca el título, artista y álbum correctos de tus canciones, los muestra y solo cambia lo que confirmas. Escribe dentro de tus MP3, FLAC y M4A sin tocar el audio, con respaldo para restaurar el último cambio.
+- **Canciones repetidas:** junta las que tienes dos veces, compara su calidad y propone conservar la mejor; tus listas y favoritos pasan a la que se queda.
+- **microSD y varias carpetas:** eliges si las descargas nuevas van a la memoria o a la tarjeta (Android 11 o superior) y qué carpetas lee la biblioteca.
+- **Aleatorio** en las playlists de Buscar.
+- **Calidad de descarga:** Baja (~48 kbps), Normal (128 kbps) o Alta (Opus de hasta ~160 kbps; no guarda la portada dentro del archivo).
+- **Fundido entre canciones** hecho por el servicio de música: funciona con la pantalla apagada, en el coche y por Bluetooth.
+- **Apoyo recomendado mejorado.**
+- **Actualizador que continúa la descarga** si se corta el internet (reintenta solo hasta 3 veces; sigue comprobando tamaño, SHA-256, firma y versión).
+- Manual y pantalla de Novedades al día. La app pesa unos 7.8 MB: unos 57 KB (1 KB = 1024 bytes) más que la 4.5.6, de los cuales unos 20 KB son la calidad de descarga, el fundido y los arreglos, y unos 37 KB las etiquetas, las repetidas, la microSD y el actualizador.
+
+### Corregido
+- El aviso «Sin conexión, reintentando…» ya no sale falso. Si YouTube rechaza el primer enlace de una canción, la app pide otro antes de que suene.
+- Los errores de reproducción quedan en Ajustes › Acerca de y ayuda.
+
+### English
+- Added: right tags from the internet (you confirm, with a restore backup); duplicate songs (keeps the best quality); saving to the microSD and reading several folders (Android 11 or later); Shuffle in Search playlists; download quality (Low, Normal, High in Opus); crossfade done by the music service; improved recommended support; an updater that resumes the download. About 57 KB more than 4.5.6 (1 KB = 1024 bytes).
+- Fixed: the “No connection, retrying…” notice is no longer false; playback errors are logged in Settings › About & help.
+
 ## [4.5.6] - 2026-12-18
 
 ### Añadido
