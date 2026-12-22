@@ -13,29 +13,31 @@
   <img src="https://img.shields.io/github/downloads/aceIHeiI/OfflineTune/total?label=descargas" alt="Descargas">
 </p>
 
-# 🪶 Pesa poco: unos 7.8 MB
+# 🪶 Pesa poco: unos 8.0 MB
 
 **OfflineTune** es un reproductor de música para Android pensado para escuchar **sin datos móviles**: en el metro, en el gimnasio o de viaje. Buscas una canción, la descargas una vez y es tuya para oírla cuando quieras.
 
 ✅ Sin anuncios  ✅ Sin suscripciones  ✅ Sin límite de canciones
 
-📦 **Cuánto pesa la app:** unos 7.8 MB. La 4.5.0 pesaba unos 5.3 MB. Los 2.5 MB de más son funciones que se sumaron desde entonces:
+📦 **Cuánto pesa la app:** unos 8.0 MB. La 4.5.0 pesaba unos 5.3 MB. Los 2.7 MB de más son funciones que se sumaron desde entonces:
 - **Unos 1.3 MB:** transmitir a la TV (Chromecast y DLNA), Ver en la TV, el vinilo y la letra, las fuentes de audio y la conexión con el coche, que antes era otra app.
 - **Unos 0.7 MB:** iconos alternativos, imágenes y textos.
 - **Unos 0.2 MB:** lo demás, incluido el manual en español e inglés.
 - **Unos 242 KB:** lo nuevo de la 4.5.5 (radio, podcasts, reproductor nuevo, Descargar álbum y más).
 - **Unos 46 KB:** lo nuevo de la 4.5.6 (1 KB = 1024 bytes): unos 28 KB por el Inicio nuevo, la interfaz configurable, los álbumes y el buscador, y unos 18 KB por la calidad de 0 a 100 con su insignia, la fuente propia por enlace y la guía de inicio, con el manual y las Novedades al día.
 - **Unos 57 KB:** lo nuevo de la 4.5.8 (1 KB = 1024 bytes): unos 20 KB por la calidad de descarga, el fundido en el servicio y los arreglos, y unos 37 KB por las etiquetas con internet, las canciones repetidas, la microSD con carpetas extra y el actualizador que continúa, con el manual y las Novedades actualizados en español e inglés.
+- **Unos 170 KB:** lo nuevo de la 4.5.9 (1 KB = 1024 bytes): pantallas, código y textos de las fuentes que descargan en MP3/M4A, la cola sin cortar la música, la copia de seguridad más completa, los álbumes más limpios, los archivos sueltos con su video, las letras más tolerantes y «Tu año con OfflineTune», con el manual y las Novedades en español e inglés.
 
 <details><summary>🇬🇧 How big the app is</summary>
 
-📦 **How big the app is:** about 7.8 MB. Version 4.5.0 was about 5.3 MB. The extra 2.5 MB are features added since then:
+📦 **How big the app is:** about 8.0 MB. Version 4.5.0 was about 5.3 MB. The extra 2.7 MB are features added since then:
 - **About 1.3 MB:** casting to the TV (Chromecast and DLNA), Watch on TV, the vinyl player and lyrics, the audio sources and the car connection, which used to be a separate app.
 - **About 0.7 MB:** alternative icons, images and texts.
 - **About 0.2 MB:** everything else, including the manual in Spanish and English.
 - **About 242 KB:** what is new in 4.5.5 (radio, podcasts, new player, Download album and more).
 - **About 46 KB:** what is new in 4.5.6 (1 KB = 1024 bytes): about 28 KB for the new Home, the configurable interface, the albums and the search, and about 18 KB for the 0-to-100 quality with its badge, your own source by link and the start guide, with the manual and What's new up to date.
 - **About 57 KB:** what is new in 4.5.8 (1 KB = 1024 bytes): about 20 KB for download quality, crossfade in the service and fixes, and about 37 KB for the tags from the internet, duplicate songs, the microSD with extra folders and the resuming updater, with the manual and What's new updated in Spanish and English.
+- **About 170 KB:** what is new in 4.5.9 (1 KB = 1024 bytes): screens, code and texts for the sources that download as MP3/M4A, the queue without stopping the music, the more complete backup, cleaner albums, loose files with their video, more tolerant lyrics and “Your year with OfflineTune”, with the manual and What's new in Spanish and English.
 
 </details>
 
@@ -43,7 +45,7 @@
 
 | Para | Archivo | Tamaño | Dónde |
 |---|---|---|---|
-| 📱 **Celular** | **`OfflineTune-v4.5.8.apk`** | unos 7.8 MB | **[Releases › 4.5.8](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
+| 📱 **Celular** | **`OfflineTune-v4.5.9.apk`** | unos 8.0 MB | **[Releases › 4.5.9](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
 | 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.1.apk`** | unos 5.5 MB | **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)** |
 
 El APK del celular ya trae **todo**, también la conexión con el coche (Velora Drive). **Ya no hay APK de Car aparte.**
@@ -69,6 +71,39 @@ El APK del celular ya trae **todo**, también la conexión con el coche (Velora 
   <img src="assets/4-ajustes-reproduccion.jpg" width="23%" alt="Ajustes de reproducción: fundido, volumen, silencios y tono">
   <img src="assets/v244-mini-estilos.jpg" width="46%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
+
+## 🆕 Nuevo en la 4.5.9
+
+- 📥 **Tus fuentes también descargan en MP3 o M4A:** si agregaste una fuente por enlace y activaste «Permitir guardar lo que ofrezca», al descargar con la calidad «Alta (tu fuente)» el archivo se guarda en su formato (por ejemplo MP3 o M4A a 256 kbps), no solo en FLAC. Eres responsable de tener derecho a usar lo que tu fuente ofrezca; OfflineTune no incluye ninguna.
+- 🎶 **Agregar a la cola sin cortar la música:** toca ⋮ (o mantén pulsado) en Buscar, la Biblioteca o tus listas y elige «Reproducir siguiente» o «Añadir al final de la cola».
+- 💾 **Copia de seguridad más completa** (portada, última reproducción y cuándo agregaste cada canción).
+- 💿 **Álbumes más limpios** y 🎬 **archivos sueltos con su video**.
+- 🎤 **Búsqueda de letras más tolerante.**
+- 🎁 **«Tu año con OfflineTune»** en tarjetas que puedes deslizar y compartir.
+- 💜 **Más para quien apoya**, solo si quiere. Lo que ya es gratis sigue siendo gratis.
+- 🛟 **Arreglo:** tus listas ya no se vacían al volver a guardar una canción.
+
+<p align="center">
+  <img src="assets/v459-novedades.png" width="23%" alt="Novedades de la 4.5.9">
+  <img src="assets/v459-cola.png" width="23%" alt="Menú ⋮ con Reproducir siguiente y Añadir al final de la cola">
+  <img src="assets/v459-manual-indice.png" width="23%" alt="Manual con la versión 4.5.9 y el índice de Novedades">
+  <img src="assets/v459-manual-novedades.png" width="23%" alt="Novedades de la 4.5.9 en el manual">
+</p>
+
+Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.9](https://github.com/aceIHeiI/OfflineTune/releases/tag/v4.5.9).
+
+<details><summary>🇬🇧 New in 4.5.9</summary>
+
+- 📥 **Your sources can now also download as MP3 or M4A:** if you added a source by link and turned on “Allow saving what it offers”, downloading with the “High (your source)” quality saves the file in its own format (for example MP3 or M4A at 256 kbps), not only FLAC. You are responsible for having the right to use what your source offers; OfflineTune includes none.
+- 🎶 **Add to the queue without stopping the music:** tap ⋮ (or press and hold) in Search, the Library or your lists and choose “Play next” or “Add to the end of the queue”.
+- 💾 **More complete backup** (cover, last played and when you added each song).
+- 💿 **Cleaner albums** and 🎬 **loose files with their video**.
+- 🎤 **More tolerant lyrics search.**
+- 🎁 **“Your year with OfflineTune”** in cards you can swipe and share.
+- 💜 **More for those who support**, only if they want to. What is already free stays free.
+- 🛟 **Fix:** your lists no longer empty when a song is saved again.
+
+</details>
 
 ## 🆕 Nuevo en la 4.5.8
 
@@ -294,7 +329,7 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 
 ## 📲 Instalación
 
-1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.5.apk`. Es el único archivo que necesitas para el celular.
+1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.9.apk`. Es el único archivo que necesitas para el celular.
 2. Ábrelo en tu teléfono y permite instalar apps de fuentes desconocidas si te lo pide.
 3. Para actualizar, instala la versión nueva encima: **no pierdes tus canciones**.
 4. Para la tele, descarga `OfflineTune-TV-v1.0.1.apk` de su [release](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1).

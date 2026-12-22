@@ -2,6 +2,26 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.9] - 2026-12-22
+
+### Añadido
+- **Tus fuentes también descargan en MP3 o M4A:** si agregaste una fuente por enlace y activaste «Permitir guardar lo que ofrezca», con la calidad «Alta (tu fuente)» el archivo se guarda en su formato (por ejemplo MP3 o M4A a 256 kbps), no solo en FLAC. Eres responsable de tener derecho a usar lo que tu fuente ofrezca; OfflineTune no incluye ninguna.
+- **Agregar a la cola sin cortar la música:** «Reproducir siguiente» y «Añadir al final de la cola» desde Buscar, la Biblioteca y tus listas.
+- **Copia de seguridad más completa:** guarda y restaura portada, última reproducción y cuándo agregaste cada canción; si falta una canción, solo se salta esa fila.
+- **Álbumes más limpios:** una sola fila «Sencillos» con buscador; se quita el número de pista pegado al nombre del artista.
+- **Archivos sueltos con su video:** buscan su video por título y artista, lo verifican y lo recuerdan.
+- **Búsqueda de letras más tolerante.**
+- **«Tu año con OfflineTune»** en tarjetas que se deslizan y se comparten.
+- **Más para quien apoya**, solo si quiere.
+- La app pesa unos 8.0 MB: unos 170 KB (1 KB = 1024 bytes) más que la 4.5.8, casi todo código nuevo, con el manual y las Novedades en español e inglés.
+
+### Corregido
+- Tus listas ya no se vacían al volver a guardar una canción (por ejemplo al volver a descargarla): se actualiza en su sitio y conserva favorito, tiempo escuchado y ajuste de letra.
+
+### English
+- Added: your sources can also download as MP3 or M4A (if you turned on “Allow saving what it offers”); add to the queue without stopping the music; a more complete backup; cleaner albums; loose files with their video; a more tolerant lyrics search; “Your year with OfflineTune” cards; more for those who support, only if they want to. About 170 KB more than 4.5.8 (1 KB = 1024 bytes).
+- Fixed: your lists no longer empty when a song is saved again.
+
 ## [4.5.8] - 2026-12-19
 
 ### Añadido
