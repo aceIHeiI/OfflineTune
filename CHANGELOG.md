@@ -2,6 +2,19 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.10] - 2026-12-22
+
+### Añadido
+- **Audios muy cortos: tú decides.** Si al escanear o importar una carpeta hay audios de menos de 10 segundos (notas de voz, audios de WhatsApp…), la app los deja fuera y te pregunta una sola vez si quieres que aparezcan en tu biblioteca. Tu respuesta se recuerda y no se borra ningún archivo.
+- La app pesa unos 8.0 MB: menos de 1 KB (780 bytes; 1 KB = 1024 bytes) más que la 4.5.9, solo código y textos.
+
+### Corregido
+- Ya se ven las últimas carpetas y listas: en Biblioteca › Carpetas, Artistas, Géneros, Álbumes, Historial y Listas, la última fila quedaba tapada por la barra de abajo y no se podía subir más.
+
+### English
+- Added: very short audios (under 10 seconds, such as voice notes or WhatsApp audios) are left out and the app asks you once whether you want them in your library. Less than 1 KB more than 4.5.9.
+- Fixed: the last folders and lists are no longer hidden behind the bottom bar.
+
 ## [4.5.9] - 2026-12-22
 
 ### Añadido

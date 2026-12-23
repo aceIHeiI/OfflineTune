@@ -27,6 +27,7 @@
 - **Unos 46 KB:** lo nuevo de la 4.5.6 (1 KB = 1024 bytes): unos 28 KB por el Inicio nuevo, la interfaz configurable, los álbumes y el buscador, y unos 18 KB por la calidad de 0 a 100 con su insignia, la fuente propia por enlace y la guía de inicio, con el manual y las Novedades al día.
 - **Unos 57 KB:** lo nuevo de la 4.5.8 (1 KB = 1024 bytes): unos 20 KB por la calidad de descarga, el fundido en el servicio y los arreglos, y unos 37 KB por las etiquetas con internet, las canciones repetidas, la microSD con carpetas extra y el actualizador que continúa, con el manual y las Novedades actualizados en español e inglés.
 - **Unos 170 KB:** lo nuevo de la 4.5.9 (1 KB = 1024 bytes): pantallas, código y textos de las fuentes que descargan en MP3/M4A, la cola sin cortar la música, la copia de seguridad más completa, los álbumes más limpios, los archivos sueltos con su video, las letras más tolerantes y «Tu año con OfflineTune», con el manual y las Novedades en español e inglés.
+- **Menos de 1 KB:** lo nuevo de la 4.5.10 (780 bytes; 1 KB = 1024 bytes): la pregunta por los audios muy cortos y los márgenes de las listas, solo código y textos.
 
 <details><summary>🇬🇧 How big the app is</summary>
 
@@ -38,6 +39,7 @@
 - **About 46 KB:** what is new in 4.5.6 (1 KB = 1024 bytes): about 28 KB for the new Home, the configurable interface, the albums and the search, and about 18 KB for the 0-to-100 quality with its badge, your own source by link and the start guide, with the manual and What's new up to date.
 - **About 57 KB:** what is new in 4.5.8 (1 KB = 1024 bytes): about 20 KB for download quality, crossfade in the service and fixes, and about 37 KB for the tags from the internet, duplicate songs, the microSD with extra folders and the resuming updater, with the manual and What's new updated in Spanish and English.
 - **About 170 KB:** what is new in 4.5.9 (1 KB = 1024 bytes): screens, code and texts for the sources that download as MP3/M4A, the queue without stopping the music, the more complete backup, cleaner albums, loose files with their video, more tolerant lyrics and “Your year with OfflineTune”, with the manual and What's new in Spanish and English.
+- **Less than 1 KB:** what is new in 4.5.10 (780 bytes; 1 KB = 1024 bytes): the question about very short audios and the list margins, just code and texts.
 
 </details>
 
@@ -45,7 +47,7 @@
 
 | Para | Archivo | Tamaño | Dónde |
 |---|---|---|---|
-| 📱 **Celular** | **`OfflineTune-v4.5.9.apk`** | unos 8.0 MB | **[Releases › 4.5.9](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
+| 📱 **Celular** | **`OfflineTune-v4.5.10.apk`** | unos 8.0 MB | **[Releases › 4.5.10](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
 | 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.1.apk`** | unos 5.5 MB | **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)** |
 
 El APK del celular ya trae **todo**, también la conexión con el coche (Velora Drive). **Ya no hay APK de Car aparte.**
@@ -71,6 +73,26 @@ El APK del celular ya trae **todo**, también la conexión con el coche (Velora 
   <img src="assets/4-ajustes-reproduccion.jpg" width="23%" alt="Ajustes de reproducción: fundido, volumen, silencios y tono">
   <img src="assets/v244-mini-estilos.jpg" width="46%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
+
+## 🆕 Nuevo en la 4.5.10
+
+- 🎙️ **Audios muy cortos: tú decides.** Si al escanear o importar una carpeta hay audios de menos de 10 segundos (notas de voz, audios de WhatsApp…), la app los deja fuera y te pregunta una sola vez si quieres que aparezcan en tu biblioteca. Tu respuesta se recuerda y no se borra ningún archivo.
+- 📜 **Ya se ven las últimas carpetas y listas:** en Biblioteca › Carpetas, Artistas, Géneros, Álbumes, Historial y Listas, la última fila quedaba tapada por la barra de abajo.
+
+<p align="center">
+  <img src="assets/v4510-audios-cortos.png" width="30%" alt="Cuadro «Audios muy cortos» con las opciones No, ignorarlos y Sí, mostrarlos">
+  <img src="assets/v4510-carpetas.png" width="30%" alt="Biblioteca › Carpetas con la última carpeta visible sobre la barra de abajo">
+  <img src="assets/v4510-novedades.png" width="30%" alt="Novedades de la 4.5.10">
+</p>
+
+Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.10](https://github.com/aceIHeiI/OfflineTune/releases/tag/v4.5.10).
+
+<details><summary>🇬🇧 New in 4.5.10</summary>
+
+- 🎙️ **Very short audios: you decide.** If, when scanning or importing a folder, there are audios shorter than 10 seconds (voice notes, WhatsApp audios…), the app leaves them out and asks you once whether you want them in your library. Your answer is remembered and no file is deleted.
+- 📜 **The last folders and lists are now visible:** in Library › Folders, Artists, Genres, Albums, History and Lists, the last row stayed behind the bottom bar.
+
+</details>
 
 ## 🆕 Nuevo en la 4.5.9
 
@@ -329,7 +351,7 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 
 ## 📲 Instalación
 
-1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.9.apk`. Es el único archivo que necesitas para el celular.
+1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.10.apk`. Es el único archivo que necesitas para el celular.
 2. Ábrelo en tu teléfono y permite instalar apps de fuentes desconocidas si te lo pide.
 3. Para actualizar, instala la versión nueva encima: **no pierdes tus canciones**.
 4. Para la tele, descarga `OfflineTune-TV-v1.0.1.apk` de su [release](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1).
