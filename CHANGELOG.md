@@ -2,6 +2,32 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.11] - 2026-12-25
+
+### Añadido
+- 🗑️ **Borrar varias listas de una vez.** En Listas › Mis listas, mantén pulsada una lista para marcar varias (hay «Todas»). De fábrica solo se elimina la lista y tus canciones se quedan en el teléfono; si eliges borrar también las canciones, un aviso te dice cuántos archivos y cuánto espacio se liberan.
+- 🙈 **Oculta lo que no es música.** Menú ⋮ de una canción › «Ocultar esta canción» (se puede volver a mostrar; el archivo queda intacto). Las notas de voz y grabaciones se ocultan de fábrica y puedes ignorar los audios cortos (Apagado / 10 s / 30 s / 1 min). Nunca se borra un archivo.
+
+### Mejorado
+- 🔎 **El escáner reconoce mejor los FLAC:** los que tienen otra extensión se reconocen por dentro y, si alguno parece venir de una fuente de menor calidad, te avisa con una advertencia (es un indicio, no una prueba; no se cambia nada).
+- 📍 **Cada canción empieza de cero al volver a ella.** Solo la que sonaba al cerrar la app retoma su minuto; lo muy largo (más de 30 minutos: mezclas, podcasts) sigue recordando dónde ibas.
+- 🛡️ **Más cuidado al borrar canciones repetidas.** Si dos canciones de la lista usan el mismo archivo, ese archivo ya no se borra; si el archivo que se conserva ya no existe, no se toca ese grupo; y un borrado grande (1 GB o más, o 50 archivos o más) pide una segunda confirmación aparte.
+- ⚡ **Canciones en línea que arrancan más rápido:** mientras suena una, la app prepara el enlace de la siguiente, y si YouTube rechaza un enlace prueba hasta 3 nuevos antes de sonar.
+- 🎚️ **Fundido solo entre canciones:** el volumen ya no sube poco a poco cuando eliges tú la canción, solo cuando una termina y pasa a la siguiente.
+- 🔋 **Menos gasto al transmitir:** la app mantiene la red despierta solo mientras baja música y guarda menos por adelantado.
+- ⏱️ **La música sigue donde iba** si Android cierra la app: al abrirla y darle play, la canción sigue en el mismo minuto.
+
+### Corregido
+- 🎞️ **La Galería ya no ve tu música como video.** El audio Opus se guardaba como «.webm» y Android lo toma por video; ahora se guarda como «.mka». Para lo que ya tienes, la app te ofrece una vez cambiar la extensión (es el mismo audio, con «Deshacer»).
+- La app pesa unos 8.0 MB: unos 53 KB (53.4 KB; 1 KB = 1024 bytes) más que la 4.5.10, solo código y textos.
+
+### English
+- Added: delete several lists at once; hide what is not music (voice notes, recordings, short audios) without deleting any file.
+- Improved: FLAC recognition and a lower-quality warning; each song starts from zero when you return to it; online songs start faster and fail less at the start; the fade only happens between songs; less drain when streaming.
+- Fixed: the Gallery no longer sees your Opus music as video (saved as “.mka”).
+- Safer: deleting repeated songs no longer deletes a file that another song also uses, and big deletions (1 GB or more, or 50 files or more) ask for a second confirmation.
+- About 53 KB more than 4.5.10.
+
 ## [4.5.10] - 2026-12-22
 
 ### Añadido
@@ -46,7 +72,7 @@ Todos los cambios importantes de OfflineTune.
 - **Fundido entre canciones** hecho por el servicio de música: funciona con la pantalla apagada, en el coche y por Bluetooth.
 - **Apoyo recomendado mejorado.**
 - **Actualizador que continúa la descarga** si se corta el internet (reintenta solo hasta 3 veces; sigue comprobando tamaño, SHA-256, firma y versión).
-- Manual y pantalla de Novedades al día. La app pesa unos 7.8 MB: unos 57 KB (1 KB = 1024 bytes) más que la 4.5.6, de los cuales unos 20 KB son la calidad de descarga, el fundido y los arreglos, y unos 37 KB las etiquetas, las repetidas, la microSD y el actualizador.
+- Manual y pantalla de Novedades al día. La app pesa unos 7.8 MB: unos 57 KB (1 KB = 1024 bytes) más que la 4.5.6, de los cuales unos 20 KB son la calidad de descarga, el fundido y los arreglos, y unos 53 KB las etiquetas, las repetidas, la microSD y el actualizador.
 
 ### Corregido
 - El aviso «Sin conexión, reintentando…» ya no sale falso. Si YouTube rechaza el primer enlace de una canción, la app pide otro antes de que suene.

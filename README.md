@@ -25,9 +25,10 @@
 - **Unos 0.2 MB:** lo demás, incluido el manual en español e inglés.
 - **Unos 242 KB:** lo nuevo de la 4.5.5 (radio, podcasts, reproductor nuevo, Descargar álbum y más).
 - **Unos 46 KB:** lo nuevo de la 4.5.6 (1 KB = 1024 bytes): unos 28 KB por el Inicio nuevo, la interfaz configurable, los álbumes y el buscador, y unos 18 KB por la calidad de 0 a 100 con su insignia, la fuente propia por enlace y la guía de inicio, con el manual y las Novedades al día.
-- **Unos 57 KB:** lo nuevo de la 4.5.8 (1 KB = 1024 bytes): unos 20 KB por la calidad de descarga, el fundido en el servicio y los arreglos, y unos 37 KB por las etiquetas con internet, las canciones repetidas, la microSD con carpetas extra y el actualizador que continúa, con el manual y las Novedades actualizados en español e inglés.
+- **Unos 57 KB:** lo nuevo de la 4.5.8 (1 KB = 1024 bytes): unos 20 KB por la calidad de descarga, el fundido en el servicio y los arreglos, y unos 53 KB por las etiquetas con internet, las canciones repetidas, la microSD con carpetas extra y el actualizador que continúa, con el manual y las Novedades actualizados en español e inglés.
 - **Unos 170 KB:** lo nuevo de la 4.5.9 (1 KB = 1024 bytes): pantallas, código y textos de las fuentes que descargan en MP3/M4A, la cola sin cortar la música, la copia de seguridad más completa, los álbumes más limpios, los archivos sueltos con su video, las letras más tolerantes y «Tu año con OfflineTune», con el manual y las Novedades en español e inglés.
 - **Menos de 1 KB:** lo nuevo de la 4.5.10 (780 bytes; 1 KB = 1024 bytes): la pregunta por los audios muy cortos y los márgenes de las listas, solo código y textos.
+- **Unos 53 KB:** lo nuevo de la 4.5.11 (1 KB = 1024 bytes): borrar varias listas, ocultar lo que no es música, el escáner de FLAC, el arranque más rápido en línea y los arreglos del reproductor, solo código y textos.
 
 <details><summary>🇬🇧 How big the app is</summary>
 
@@ -37,9 +38,10 @@
 - **About 0.2 MB:** everything else, including the manual in Spanish and English.
 - **About 242 KB:** what is new in 4.5.5 (radio, podcasts, new player, Download album and more).
 - **About 46 KB:** what is new in 4.5.6 (1 KB = 1024 bytes): about 28 KB for the new Home, the configurable interface, the albums and the search, and about 18 KB for the 0-to-100 quality with its badge, your own source by link and the start guide, with the manual and What's new up to date.
-- **About 57 KB:** what is new in 4.5.8 (1 KB = 1024 bytes): about 20 KB for download quality, crossfade in the service and fixes, and about 37 KB for the tags from the internet, duplicate songs, the microSD with extra folders and the resuming updater, with the manual and What's new updated in Spanish and English.
+- **About 57 KB:** what is new in 4.5.8 (1 KB = 1024 bytes): about 20 KB for download quality, crossfade in the service and fixes, and about 53 KB for the tags from the internet, duplicate songs, the microSD with extra folders and the resuming updater, with the manual and What's new updated in Spanish and English.
 - **About 170 KB:** what is new in 4.5.9 (1 KB = 1024 bytes): screens, code and texts for the sources that download as MP3/M4A, the queue without stopping the music, the more complete backup, cleaner albums, loose files with their video, more tolerant lyrics and “Your year with OfflineTune”, with the manual and What's new in Spanish and English.
 - **Less than 1 KB:** what is new in 4.5.10 (780 bytes; 1 KB = 1024 bytes): the question about very short audios and the list margins, just code and texts.
+- **About 53 KB:** what is new in 4.5.11 (1 KB = 1024 bytes): deleting several lists, hiding what is not music, the FLAC scanner, faster online starts and the player fixes, just code and texts.
 
 </details>
 
@@ -47,7 +49,7 @@
 
 | Para | Archivo | Tamaño | Dónde |
 |---|---|---|---|
-| 📱 **Celular** | **`OfflineTune-v4.5.10.apk`** | unos 8.0 MB | **[Releases › 4.5.10](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
+| 📱 **Celular** | **`OfflineTune-v4.5.11.apk`** | unos 8.0 MB | **[Releases › 4.5.11](https://github.com/aceIHeiI/OfflineTune/releases/latest)** |
 | 📺 **Tele** (Android TV, Google TV, Fire TV) | **`OfflineTune-TV-v1.0.1.apk`** | unos 5.5 MB | **[Releases › TV 1.0.1](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1)** |
 
 El APK del celular ya trae **todo**, también la conexión con el coche (Velora Drive). **Ya no hay APK de Car aparte.**
@@ -73,6 +75,34 @@ El APK del celular ya trae **todo**, también la conexión con el coche (Velora 
   <img src="assets/4-ajustes-reproduccion.jpg" width="23%" alt="Ajustes de reproducción: fundido, volumen, silencios y tono">
   <img src="assets/v244-mini-estilos.jpg" width="46%" alt="Mini reproductor: A tarjeta flotante, B barra plana y C color de la portada">
 </p>
+
+## 🆕 Nuevo en la 4.5.11
+
+- 🗑️ **Borrar varias listas de una vez.** En Listas › Mis listas, mantén pulsada una lista para marcar varias (hay «Todas»). De fábrica solo se elimina la lista y tus canciones se quedan en el teléfono; si eliges borrar también las canciones, un aviso te dice cuántos archivos y cuánto espacio se liberan.
+- 🙈 **Oculta lo que no es música.** Menú ⋮ de una canción › «Ocultar esta canción» (se puede volver a mostrar; el archivo queda intacto). Las notas de voz y grabaciones se ocultan de fábrica y puedes ignorar los audios cortos (Apagado / 10 s / 30 s / 1 min). Nunca se borra un archivo.
+- 🎞️ **La Galería ya no ve tu música como video.** El audio Opus se guardaba como «.webm» y Android lo toma por video; ahora se guarda como «.mka». Para lo que ya tienes, la app te ofrece una vez cambiar la extensión (es el mismo audio, con «Deshacer»).
+- 🔎 **El escáner reconoce mejor los FLAC:** los que tienen otra extensión se reconocen por dentro y, si alguno parece venir de una fuente de menor calidad, te avisa con una advertencia (es un indicio, no una prueba; no se cambia nada).
+- 📍 **Cada canción empieza de cero al volver a ella.** Solo la que sonaba al cerrar la app retoma su minuto; lo muy largo (más de 30 minutos: mezclas, podcasts) sigue recordando dónde ibas.
+- ⚡ **Canciones en línea que arrancan más rápido:** mientras suena una, la app prepara el enlace de la siguiente, y si YouTube rechaza un enlace prueba hasta 3 nuevos antes de sonar.
+- 🎚️ **Fundido solo entre canciones:** el volumen ya no sube poco a poco cuando eliges tú la canción, solo cuando una termina y pasa a la siguiente.
+- 🔋 **Menos gasto al transmitir:** la app mantiene la red despierta solo mientras baja música y guarda menos por adelantado.
+- ⏱️ **La música sigue donde iba** si Android cierra la app: al abrirla y darle play, la canción sigue en el mismo minuto.
+
+Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.11](https://github.com/aceIHeiI/OfflineTune/releases/tag/v4.5.11).
+
+<details><summary>🇬🇧 New in 4.5.11</summary>
+
+- 🗑️ **Delete several lists at once.** In Lists › My lists, long-press a list to select several (there is “All”). By default only the list is removed and your songs stay on the phone; if you choose to delete the songs too, a notice tells you how many files and how much space are freed.
+- 🙈 **Hide what is not music.** Song ⋮ menu › “Hide this song” (it can be shown again; the file is untouched). Voice notes and recordings are hidden by default and you can ignore short audios (Off / 10 s / 30 s / 1 min). No file is ever deleted.
+- 🎞️ **The Gallery no longer sees your music as video.** Opus audio was saved as “.webm” and Android takes that for video; now it is saved as “.mka”. For what you already have, the app offers once to change the extension (same audio, with “Undo”).
+- 🔎 **The scanner recognizes FLAC better:** those with another extension are recognized from the inside and, if one seems to come from a lower-quality source, you get a warning (a hint, not proof; nothing is changed).
+- 📍 **Each song starts from zero when you come back to it.** Only the song playing when you closed the app resumes its minute; very long items (over 30 minutes: mixes, podcasts) still remember where you were.
+- ⚡ **Online songs that start faster:** while one plays, the app prepares the link of the next one, and if YouTube rejects a link it tries up to 3 new ones before playing.
+- 🎚️ **Fade only between songs:** the volume no longer rises slowly when you pick the song yourself, only when one ends and the next begins.
+- 🔋 **Less drain when streaming:** the app keeps the network awake only while music downloads and buffers less ahead.
+- ⏱️ **The music keeps going where it was** if Android closes the app: when you open it and press play, the song continues at the same minute.
+
+</details>
 
 ## 🆕 Nuevo en la 4.5.10
 
@@ -351,7 +381,7 @@ Todo el detalle está en el [CHANGELOG](CHANGELOG.md) y en el [release 4.5.3](ht
 
 ## 📲 Instalación
 
-1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.10.apk`. Es el único archivo que necesitas para el celular.
+1. Ve a **[Releases](https://github.com/aceIHeiI/OfflineTune/releases/latest)** y descarga `OfflineTune-v4.5.11.apk`. Es el único archivo que necesitas para el celular.
 2. Ábrelo en tu teléfono y permite instalar apps de fuentes desconocidas si te lo pide.
 3. Para actualizar, instala la versión nueva encima: **no pierdes tus canciones**.
 4. Para la tele, descarga `OfflineTune-TV-v1.0.1.apk` de su [release](https://github.com/aceIHeiI/OfflineTune/releases/tag/tv-v1.0.1).
