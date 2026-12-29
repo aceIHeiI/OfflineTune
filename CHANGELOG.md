@@ -2,6 +2,17 @@
 
 Todos los cambios importantes de OfflineTune.
 
+## [4.5.12] - 2026-12-29
+
+### Mejorado
+- 🎚️ **Fundido también al cambiar de canción y al pausar.** Con «Fundido entre canciones» activado (Ajustes › Reproducción), el volumen baja y sube un instante (hasta 1,2 segundos, nunca más que el fundido que elegiste) cuando tocas Siguiente o Anterior y cuando pausas o reanudas, para que no haya cortes bruscos. Con el fundido en Desactivado todo cambia directo, como antes.
+- 🆕 **Cuatro opciones nuevas, todas apagadas de fábrica (Ajustes):** *Escuchar juntos* (misma música a la vez en la misma red Wi-Fi), *Contar mis escuchas*, *Historial de YouTube* y *Pantalla de YouTube* (un YouTube dentro de OfflineTune con búsqueda, descarga como música o como video y ventanita flotante; con tu sesión de Cuenta muestra recomendados, suscripciones e historial, solo lectura). Las de YouTube son **experimentales**: usan la vía interna y no oficial de YouTube y, si cambia, pueden dejar de funcionar (la app lo avisa).
+- 💜 **Más para quien apoya el proyecto.** Quien apoya tiene extras de diseño y de calidad; todo lo demás sigue gratis y sin anuncios para todos.
+- La app pesa unos 8.9 MB: unos 831 KB más que la 4.5.11 (1 KB = 1024 bytes); las cuatro opciones nuevas suman unos 133 KB, el resto son imágenes de diseño, código y textos.
+
+### English
+- Smoother fade when changing song and pausing; four new options, all off by default (Listen together, Count my listens, YouTube history, YouTube screen — the YouTube ones are experimental and use YouTube's unofficial route); more for supporters. About 8.9 MB (about 831 KB more than 4.5.11).
+
 ## [4.5.11] - 2026-12-25
 
 ### Añadido
